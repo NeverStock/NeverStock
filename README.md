@@ -2,7 +2,7 @@
   <img src="./neverstock.png" width="100%" alt="NeverStock — Free, open-source apps for a range of platforms">
 </p>
 
-I want each app to feel at home on your device. I’ll share the source code here so you can see how it works and adapt it to your needs.
+I want each app to feel at home on your device. I use AI tools during development. You can explore the source code here and adapt it to your needs.
 
 ### Support my work
 
